@@ -1,0 +1,65 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Renzo ❤️ Anghely</title>
+
+<link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@300;500;700&display=swap" rel="stylesheet">
+<link href="https://unpkg.com/aos@2.3.1/dist/aos.css" rel="stylesheet">
+
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<!-- INTRO CINEMÁTICA -->
+<section class="intro">
+    <h1 class="logo">R ❤️ A</h1>
+    <p class="subtitle">Una historia que empezó hace 2 años y 10 meses</p>
+    <button id="enter">Entrar</button>
+</section>
+
+<!-- CONTENIDO PRINCIPAL -->
+<section id="main" class="hidden">
+
+    <div class="glass" data-aos="fade-up">
+        <h2 id="typed"></h2>
+    </div>
+
+    <div class="glass" data-aos="fade-up" data-aos-delay="200">
+        <h2>Antes de continuar...</h2>
+        <p>¿Qué día empezó nuestra historia?</p>
+        <input type="text" id="answer" placeholder="Escribe aquí">
+        <button onclick="checkAnswer()">Responder</button>
+        <p id="quizResult"></p>
+    </div>
+
+    <div class="glass hidden" id="gallery" data-aos="fade-up">
+        <h2>Nuestros recuerdos 📸</h2>
+        <div class="carousel">
+            <img src="fotos/1.jpg">
+            <img src="fotos/2.jpg">
+            <img src="fotos/3.jpg">
+        </div>
+    </div>
+
+    <div class="glass hidden" id="finalSection" data-aos="zoom-in">
+        <h2>Gracias por estos 2 años y 10 meses</h2>
+        <p>Eres mi presente y mi futuro, Anghely.</p>
+        <button class="finalBtn" onclick="finalMessage()">Acepto seguir contigo 💍</button>
+    </div>
+
+</section>
+
+<!-- Música (reemplaza VIDEO_ID) -->
+<iframe id="music"
+width="0" height="0"
+src="https://www.youtube.com/embed/VIDEO_ID?enablejsapi=1"
+frameborder="0"
+allow="autoplay">
+</iframe>
+
+<script src="https://unpkg.com/aos@2.3.1/dist/aos.js"></script>
+<script src="script.js"></script>
+</body>
+</html>
